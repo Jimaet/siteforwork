@@ -520,50 +520,56 @@ section{
     font-size:17px;
     opacity:.95;
 }
-#gallery{
-    background:var(--bg);
-}
 .gallery{
     display:grid;
-    grid-template-columns:repeat(3,1fr);
-    grid-auto-rows:260px;
-    gap:20px;
+    grid-template-columns:repeat(12,1fr);
+    gap:24px;
 }
+
+
 .gallery img{
     width:100%;
     height:100%;
+    min-height:280px;
     object-fit:cover;
-    border-radius:22px;
+    border-radius:24px;
     cursor:pointer;
     transition:.45s;
     border:1px solid var(--border);
 }
+
+
+/* большая первая фотография */
+.gallery img:nth-child(1){
+    grid-column:span 5;
+    grid-row:span 2;
+}
+
+
+/* обычные */
+.gallery img:nth-child(2),
+.gallery img:nth-child(3){
+    grid-column:span 4;
+}
+
+
+/* широкая */
+.gallery img:nth-child(4){
+    grid-column:span 7;
+}
+
+
+/* маленькие */
+.gallery img:nth-child(5),
+.gallery img:nth-child(6){
+    grid-column:span 5;
+}
+
+
 .gallery img:hover{
     transform:scale(1.04);
     border-color:var(--green);
     box-shadow:var(--shadow);
-}
-/* Большие фотографии */
-.gallery img:nth-child(1){
-    grid-row:span 2;
-}
-.gallery img:nth-child(4){
-    grid-column:span 2;
-}
-.gallery img:nth-child(6){
-    grid-column:span 2;
-}
-.gallery img{
-    position:relative;
-    overflow:hidden;
-}
-.gallery img::selection{
-    background:none;
-}
-.workflow-card,
-.stat-item,
-.gallery img{
-    will-change:transform;
 }
 .workflow-card::after,
 .service-card::after,
@@ -651,11 +657,16 @@ section{
     margin-bottom:22px;
 }
 .review-avatar{
-    width:70px;
-    height:70px;
+    width:75px;
+    height:75px;
+    flex-shrink:0;
     border-radius:50%;
     object-fit:cover;
+    object-position:center;
     border:3px solid rgba(35,211,107,.3);
+}
+.review{
+    min-height:350px;
 }
 .review h3{
     font-size:22px;
@@ -945,8 +956,22 @@ footer{
     .reviews,
     .statistics-grid,
     .gallery{
-        grid-template-columns:1fr;
-    }
+    grid-template-columns:1fr;
+    gap:18px;
+}
+
+
+.gallery img,
+.gallery img:nth-child(1),
+.gallery img:nth-child(2),
+.gallery img:nth-child(3),
+.gallery img:nth-child(4),
+.gallery img:nth-child(5),
+.gallery img:nth-child(6){
+    grid-column:auto;
+    grid-row:auto;
+    height:260px;
+}
     .gallery{
         grid-auto-rows:240px;
     }
