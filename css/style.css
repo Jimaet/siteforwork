@@ -1,6 +1,3 @@
-/*==================================================
-                    RESET
-==================================================*/
 *,
 *::before,
 *::after{
@@ -62,16 +59,10 @@ ul{
     background:var(--green);
     color:#111;
 }
-/*==================================================
-                CONTAINER
-==================================================*/
 .container{
     width:min(var(--container),calc(100% - 48px));
     margin-inline:auto;
 }
-/*==================================================
-                HEADER
-==================================================*/
 header{
     position:fixed;
     top:0;
@@ -134,9 +125,6 @@ nav a:hover::after{
     transform:translateY(-4px);
     background:var(--green-hover);
 }
-/*==================================================
-                MOBILE BUTTON
-==================================================*/
 .menu-button{
     display:none;
     flex-direction:column;
@@ -149,9 +137,6 @@ nav a:hover::after{
     background:white;
     border-radius:20px;
 }
-/*==================================================
-                    HERO
-==================================================*/
 .hero{
     min-height:100vh;
     display:flex;
@@ -248,9 +233,6 @@ nav a:hover::after{
     border-radius:28px;
     box-shadow:var(--shadow);
 }
-/*==================================================
-                    SECTIONS
-==================================================*/
 section{
     padding:110px 0;
 }
@@ -274,9 +256,6 @@ section{
     max-width:800px;
     margin:auto;
 }
-/*==================================================
-                ADVANTAGES
-==================================================*/
 .advantages-grid{
     display:grid;
     grid-template-columns:repeat(4,1fr);
@@ -322,9 +301,6 @@ section{
 .advantage-card p{
     color:var(--gray);
 }
-/*==================================================
-                    SERVICES
-==================================================*/
 #services{
     background:var(--bg2);
     position:relative;
@@ -392,9 +368,6 @@ section{
 .service-content a:hover{
     letter-spacing:.5px;
 }
-/*==================================================
-                GLASS EFFECT
-==================================================*/
 .advantage-card,
 .service-card{
     position:relative;
@@ -419,9 +392,6 @@ section{
 .service-card:hover::before{
     opacity:1;
 }
-/*==================================================
-                COMMON ANIMATION
-==================================================*/
 .advantage-card,
 .service-card{
     animation:fadeUp .8s ease both;
@@ -436,9 +406,6 @@ section{
         transform:translateY(0);
     }
 }
-/*==================================================
-                BACKGROUND LIGHT
-==================================================*/
 #about{
     position:relative;
     overflow:hidden;
@@ -454,17 +421,11 @@ section{
     top:-150px;
     filter:blur(80px);
 }
-/*==================================================
-            IMAGE OPTIMIZATION
-==================================================*/
 .hero-image img,
 .service-card img{
     user-select:none;
     -webkit-user-drag:none;
 }
-/*==================================================
-                WORKFLOW
-==================================================*/
 .workflow{
     position:relative;
     overflow:hidden;
@@ -523,9 +484,6 @@ section{
 .workflow-card p{
     color:var(--gray);
 }
-/*==================================================
-                STATISTICS
-==================================================*/
 .statistics{
     background:
         linear-gradient(
@@ -562,9 +520,6 @@ section{
     font-size:17px;
     opacity:.95;
 }
-/*==================================================
-                GALLERY
-==================================================*/
 #gallery{
     background:var(--bg);
 }
@@ -598,9 +553,6 @@ section{
 .gallery img:nth-child(6){
     grid-column:span 2;
 }
-/*==================================================
-                IMAGE EFFECT
-==================================================*/
 .gallery img{
     position:relative;
     overflow:hidden;
@@ -608,17 +560,11 @@ section{
 .gallery img::selection{
     background:none;
 }
-/*==================================================
-                COMMON HOVER
-==================================================*/
 .workflow-card,
 .stat-item,
 .gallery img{
     will-change:transform;
 }
-/*==================================================
-                SOFT SHADOWS
-==================================================*/
 .workflow-card::after,
 .service-card::after,
 .advantage-card::after{
@@ -630,9 +576,6 @@ section{
     box-shadow:
         inset 0 1px 0 rgba(255,255,255,.05);
 }
-/*==================================================
-            SECTION DIVIDER
-==================================================*/
 .statistics{
     position:relative;
 }
@@ -666,9 +609,6 @@ section{
             transparent
         );
 }
-/*==================================================
-                    REVIEWS
-==================================================*/
 #reviews{
     background:var(--bg2);
     position:relative;
@@ -733,9 +673,6 @@ section{
     font-size:22px;
     letter-spacing:3px;
 }
-/*==================================================
-                    CTA
-==================================================*/
 .cta{
     position:relative;
     overflow:hidden;
@@ -776,9 +713,6 @@ section{
 .cta .btn:hover{
     transform:translateY(-5px);
 }
-/*==================================================
-                    CONTACTS
-==================================================*/
 #contacts{
     background:var(--bg);
 }
@@ -821,9 +755,6 @@ section{
 .contact-item span{
     color:var(--gray);
 }
-/*==================================================
-                SOCIAL BUTTONS
-==================================================*/
 .social-buttons{
     display:flex;
     gap:18px;
@@ -844,9 +775,6 @@ section{
 .social-buttons a:hover{
     transform:translateY(-4px);
 }
-/*==================================================
-                    FOOTER
-==================================================*/
 footer{
     background:#080b10;
     border-top:1px solid var(--border);
@@ -879,9 +807,6 @@ footer{
 .footer-copy{
     color:var(--gray);
 }
-/*==================================================
-                FLOAT BUTTONS
-==================================================*/
 .whatsapp-button{
     position:fixed;
     right:25px;
@@ -921,9 +846,6 @@ footer{
     background:var(--green);
     color:#111;
 }
-/*==================================================
-                LARGE SCREENS
-==================================================*/
 @media (min-width:1600px){
     :root{
         --container:1500px;
@@ -935,9 +857,6 @@ footer{
         max-width:900px;
     }
 }
-/*==================================================
-                NOTEBOOK
-==================================================*/
 @media (max-width:1200px){
     .advantages-grid{
         grid-template-columns:repeat(2,1fr);
@@ -958,9 +877,6 @@ footer{
         grid-template-columns:repeat(2,1fr);
     }
 }
-/*==================================================
-                TABLET
-==================================================*/
 @media (max-width:992px){
     header .container{
         height:75px;
@@ -1016,9 +932,6 @@ footer{
         grid-template-columns:1fr;
     }
 }
-/*==================================================
-                MOBILE
-==================================================*/
 @media (max-width:768px){
     section{
         padding:80px 0;
@@ -1071,13 +984,10 @@ footer{
         flex-direction:column;
         text-align:center;
     }
-    .footer-links{
-        justify-content:center;
-    }
+.footer-links{
+    justify-content:center;
 }
-/*==================================================
-                SMALL PHONES
-==================================================*/
+}
 @media (max-width:480px){
     .logo{
         font-size:24px;
@@ -1136,9 +1046,6 @@ footer{
         bottom:15px;
     }
 }
-/*==================================================
-                SCROLL ANIMATION
-==================================================*/
 .fade-up{
     opacity:0;
     transform:translateY(60px);
@@ -1150,9 +1057,6 @@ footer{
     opacity:1;
     transform:translateY(0);
 }
-/*==================================================
-                BUTTON EFFECTS
-==================================================*/
 .btn{
     position:relative;
     overflow:hidden;
@@ -1181,9 +1085,6 @@ footer{
         left:150%;
     }
 }
-/*==================================================
-                IMAGE HOVER
-==================================================*/
 .hero-image img,
 .gallery img,
 .service-card img{
@@ -1197,9 +1098,6 @@ footer{
 .gallery img:hover{
     filter:brightness(1.08);
 }
-/*==================================================
-                LIGHTBOX
-==================================================*/
 .lightbox{
     position:fixed;
     inset:0;
@@ -1240,9 +1138,6 @@ footer{
     cursor:pointer;
     color:white;
 }
-/*==================================================
-                CUSTOM SCROLLBAR
-==================================================*/
 ::-webkit-scrollbar{
     width:10px;
 }
@@ -1256,16 +1151,10 @@ footer{
 ::-webkit-scrollbar-thumb:hover{
     background:#38ea82;
 }
-/*==================================================
-                HEADER ON SCROLL
-==================================================*/
 header.scrolled{
     background:rgba(8,12,18,.92);
     box-shadow:0 15px 45px rgba(0,0,0,.35);
 }
-/*==================================================
-                LOADER
-==================================================*/
 body.loaded .hero{
     animation:heroAppear 1s ease;
 }
@@ -1279,9 +1168,6 @@ body.loaded .hero{
         transform:translateY(0);
     }
 }
-/*==================================================
-                FLOATING
-==================================================*/
 .hero-image{
     animation:floating 6s ease-in-out infinite;
 }
@@ -1296,9 +1182,6 @@ body.loaded .hero{
         transform:translateY(0px);
     }
 }
-/*==================================================
-                PERFORMANCE
-==================================================*/
 .hero-image,
 .service-card,
 .review,
@@ -1307,9 +1190,6 @@ body.loaded .hero{
     will-change:transform;
     transform:translateZ(0);
 }
-/*==================================================
-        REDUCED MOTION SUPPORT
-==================================================*/
 @media (prefers-reduced-motion:reduce){
     *{
         animation:none!important;
@@ -1317,17 +1197,11 @@ body.loaded .hero{
         scroll-behavior:auto!important;
     }
 }
-/*==================================================
-                FOCUS
-==================================================*/
 a:focus-visible,
 button:focus-visible{
     outline:3px solid var(--green);
     outline-offset:4px;
 }
-/*==================================================
-                TEXT WRAPPING
-==================================================*/
 h1,
 h2,
 h3{
@@ -1336,9 +1210,6 @@ h3{
 p{
     text-wrap:pretty;
 }
-/*==================================================
-                SMOOTH CARDS
-==================================================*/
 .service-card,
 .review,
 .workflow-card,
@@ -1358,6 +1229,3 @@ p{
         0 0 0 1px rgba(35,211,107,.2),
         0 25px 60px rgba(0,0,0,.45);
 }
-/*==================================================
-                END
-==================================================*/
